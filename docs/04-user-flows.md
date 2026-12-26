@@ -138,7 +138,7 @@ flowchart TD
     I --> J["Apply icon to design and preview"]
 ```
 
-The Iconify integration depends on successful browser access, response validation, and supported icon collection licensing (PLN-07).
+See [PLN-07 — Iconify API validation](07-iconify-api.md) for the API contract, live checks, collection licensing, and pending browser checks.
 
 ### UF-03 — Generate a QR code from an existing URL
 
@@ -158,6 +158,8 @@ flowchart TD
 
 > [!IMPORTANT]
 > A QR generated from a user-provided URL does not create or publish a catalog. The QR for a real PublikaQR project is introduced during the Full Stack MVP.
+
+See [PLN-QR-01 — Local QR generation validation](qr-library-validation.md) for PNG round-trip results and the remaining browser and phone checks.
 
 ---
 
@@ -351,7 +353,7 @@ No registration or login is required for published content. Visitors cannot modi
 - All primary actions remain accessible from 320px screen width.
 - Forms, dialogs, and menus maintain keyboard access and visible focus.
 
-Specific layouts will be established in PLN-05 (wireframes) and PLN-06 (design system).
+See [PLN-05 — Initial wireframes](05-wireframes.md) and [PLN-06 — Design system](06-design-system.md) for design progress and Figma references.
 
 ---
 
@@ -385,5 +387,5 @@ These criteria describe planned functionality and are not evidence of executed t
 - [Project Overview](01-product-overview.md) — PLN-01
 - [MVP Scope and Requirements](02-mvp-scope.md) — PLN-02
 - [User Roles and Permissions](03-user-roles-and-permissions.md) — PLN-03
-- PLN-05 — Design initial wireframes (next)
+- [Initial wireframes](05-wireframes.md) — PLN-05 (next)
 
